@@ -1,0 +1,7 @@
+Flask
+gunicorn
+flask-cors
+firebase-admin
+openai
+python-dotenv
+requests

@@ -1,0 +1,83 @@
+.warrior-card {
+  display: flex;
+  flex-direction: column;
+  background: #fffdf9;
+  border: 2px solid #f3e8d2;
+  border-radius: 24px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  max-width: 360px;
+  margin: auto;
+}
+
+.warrior-card:hover {
+  transform: translateY(-5px);
+}
+
+.warrior-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 1.5rem;
+  border: 4px solid #c79f57;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+}
+
+.warrior-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.warrior-name {
+  font-size: 1.4rem;
+  color: #2d1d4f;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 0.5rem;
+}
+
+.warrior-bio {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.warrior-buttons {
+  display: flex;
+  justify-content: flex-start;
+  gap: 0.8rem;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.chat-btn {
+  background-color: #5a3e85;
+  color: white;
+}
+
+.chat-btn:hover {
+  background-color: #432c6e;
+}
+
+.quiz-btn {
+  background-color: #c0392b;
+  color: white;
+}
+
+.quiz-btn:hover {
+  background-color: #a32b1a;
+}

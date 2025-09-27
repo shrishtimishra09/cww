@@ -1,0 +1,109 @@
+.multiwarrior-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #fef3c7, #eef2ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.multiwarrior-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1e1b4b;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+}
+
+.multiwarrior-form {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 2rem;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.select-warriors {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.select-warriors select {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  color: #1f2937;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.select-warriors select:hover {
+  border-color: #4338ca;
+}
+
+textarea {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  resize: none;
+  color: #1f2937;
+  background-color: #f9fafb;
+}
+
+.multiwarrior-btn {
+  padding: 0.85rem 1.5rem;
+  border-radius: 0.75rem;
+  border: none;
+  background: linear-gradient(to right, #4338ca, #6366f1);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.multiwarrior-btn:hover:enabled {
+  background: linear-gradient(to right, #3730a3, #4f46e5);
+  transform: scale(1.05);
+}
+
+.debate-container {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 900px;
+  flex-wrap: wrap;
+}
+
+.debate-column {
+  flex: 1;
+  min-width: 280px;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.debate-column h4 {
+  margin-bottom: 1rem;
+  color: #1e1b4b;
+  font-family: 'Playfair Display', serif;
+}
+
+.debate-column p {
+  color: #374151;
+  font-size: 1rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
